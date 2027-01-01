@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OBSIDIAN — Тюнинг-ателье</title>
+<meta name="description" content="OBSIDIAN — интерактивное портфолио тюнинг-ателье. Примерь цвет, диски, обвесы и интерьер Audi A7.">
+<meta property="og:title" content="OBSIDIAN — Audi A7">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Кинематографическая презентация и конфигуратор Audi A7.">
+<meta property="og:image" content="preview.jpg">
+<meta property="og:image:alt" content="Чёрная Audi A7 на ночной дороге">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#070809">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" fetchpriority="high"  href="assets/refine-night.webp" as="image">
+<link rel="license" href="CREDITS.txt">
+<link rel="stylesheet" href="style.css?v=release1">
+<script defer src="wheel.js?v=release1"></script><script defer src="hero.js?v=release1"></script><script defer src="app.js?v=release1"></script>
+</head><body>
+<header>
+<button id="burger" aria-controls="nav" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+<a class="brand" href="#home" aria-label="Obsidian"><svg viewBox="0 0 100 44" fill="none" stroke="currentColor" stroke-width="2.7">
+<path d="M3 39l1-15 6-7 9-2 9-10Q50 0 72 5l9 10 9 2 6 7 1 15M8 40h84M19 15q31-3 62 0M5 17l-3-3h10m83 3 3-3H88M30 26h40l-5 10H35Z"/>
+<path stroke="#ff283b" stroke-width="4" d="M9 23l13 3 4 4m65-7-13 3-4 4"/></svg>OBSIDIAN</a>
+<nav id="nav"></nav>
+<div class="language"><button data-lang="ru">RU</button><span>/</span><button data-lang="en">EN</button></div>
+<a class="glass book" aria-haspopup="dialog" href="#booking"></a>
+</header>
+<div class="scroll-track"><div class="scroll-window"><main>
+<section id="home">
+<div class="scene"><div class="night"><img src="assets/refine-night.webp" alt="Audi A7 Sportback 4K"><video class="night-loop" muted playsinline loop preload="none" aria-hidden="true" disablepictureinpicture></video></div></div>
+<div class="copy"><div class="label"></div><h1>OBSIDIAN</h1><div class="script"></div><p></p><a class="glass explore" href="#paint"></a></div>
+<a class="scroll" href="#paint"><i></i><span></span><span class="swipe"></span></a>
+</section>
+<div class="travel">
+<div class="camera-track" aria-hidden="true">
+ <div class="side-view"><div class="profile"><div class="paint-shot" data-id="14-0"><img src="assets/paint/14-0.webp" alt=""></div><div class="small-wheel rear-copy"><img src="assets/layer-ceramic-rotor.webp" alt=""><img src="assets/layer-ceramic-caliper.webp" alt=""><div class="spin"><img src="assets/layer-tyre0.webp" alt=""><img src="assets/layer-rim.webp" alt=""></div></div><div class="small-wheel front-copy"><img src="assets/layer-ceramic-rotor.webp" alt=""><img src="assets/layer-ceramic-caliper.webp" alt=""><div class="spin"><img src="assets/layer-tyre0.webp" alt=""><img src="assets/layer-rim.webp" alt=""></div></div></div></div>
+ <div class="kit-view"><div class="kits"></div></div>
+ <div class="close-view"><img src="assets/ceramic-arch.webp" alt=""></div>
+ <div class="hub"><div class="rim"></div></div>
+</div>
+<section id="paint">
+<div class="copy"></div>
+<div class="scene"><div class="side-slot"></div></div>
+<div class="panel"><div class="colour-control"><div class="palette" role="group"></div><span class="swatch-name"></span></div><div class="finish" role="group"></div></div>
+</section>
+<section id="wheels"><div class="scene"><div class="hub-slot"></div></div><div class="copy"></div></section>
+<section id="body"><div class="scene"><div class="kit-slot"></div></div><div class="copy"></div></section>
+</div>
+<section id="power"><div class="scene"><div class="motor"><img loading="lazy" decoding="async" width="1920" height="1080" style="height:auto" src="assets/engine-v6.webp" alt="V6 TFSI"></div></div><div class="copy"></div><div class="right"></div></section>
+<section id="interior"><div class="scene"><div class="seats"></div></div><div class="copy"></div></section>
+<section id="contact"><div class="scene"><div class="front"><img loading="lazy" decoding="async" width="1920" height="1080" style="height:auto" src="assets/refine-front.webp" alt="Audi A7"></div></div><div class="copy"></div>
+<div class="contacts"><span class="demo-tag"></span><button class="glass request" aria-haspopup="dialog"></button><p></p></div></section>
+<section id="faq"><div class="copy"></div><div id="questions"></div></section>
+</main></div></div>
+<footer></footer>
+<div class="controller"><button id="pause"></button><b>01</b><div class="track"><i></i></div><small>08</small><button class="prev glass"></button><button class="next glass"></button></div>
+<dialog id="booking" aria-labelledby="bookTitle" aria-describedby="notice">
+<button type="button" class="dismiss">×</button>
+<div class="label demo-tag"></div><h2 id="bookTitle"></h2>
+<p id="notice"></p>
+<form autocomplete="off" novalidate>
+<label><span></span><input id="model" required maxlength="70" placeholder="Audi A7" autofocus></label>
+<label><span></span><select id="service" required></select></label>
+<label><span></span><textarea id="notes" rows="3" maxlength="700"></textarea></label>
+<div role="alert"></div><button class="glass submit"></button>
+</form>
+<div class="result" hidden><p role="status"></p><button class="glass done"></button></div>
+</dialog>
+</body></html>

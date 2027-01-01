@@ -1,0 +1,22 @@
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+# Local diagnostics, logs and temporary files
+*.log
+*.tmp
+*.bak
+__pycache__/
+node_modules/
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Local release archives
+*.zip
+*.7z
+*.rar

@@ -1,0 +1,9 @@
+Audi A7 Sportback 2018 55 TFSI
+Author: Chrisaelus
+Source: https://sketchfab.com/3d-models/audi-a7-sportback-2018-55-tfsi-8a045bc6d5744992828026d7ff78c735
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Asset obtained via Objaverse (allenai/objaverse, glbs/000-157/8a045bc6d5744992828026d7ff78c735.glb).
+
+OBSIDIAN adaptation: baked transforms, metre scaling, quantised geometry, shared wheel geometry, separate bonnet and seats, replacement materials and lights, upholstery, headliner, engine bay, wheels, styling variants and animation controls. The original author does not endorse these modifications.
+Cinematic adaptation: Blender Cycles materials, motion, scene lighting, grille, ventilated brake discs, night skyline, studio floor and camera setup.
